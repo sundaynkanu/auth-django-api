@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-n=bp+brslzpq#mhz9r(#bpo2krjwlh-ll7t0g@t+7qgpcdx!4k
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
-ALLOWED_HOSTS = ["*"]
+ALLOWED_HOSTS = ["https://restaurant-8pof.onrender.com"]
 
 
 # Application definition
@@ -195,8 +195,11 @@ AUTH_USER_MODEL = "authentication.CustomUser"
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/5.2/howto/static-files/
 
-STATIC_URL = 'static/'
-
+STATIC_URL = "/static/"
+STATIC_ROOT = os.path.join(BASE_DIR, "staticfiles")  
+STATICFILES_DIRS = [
+    os.path.join(BASE_DIR, "static"),  
+]
 
 # settings.py
 
