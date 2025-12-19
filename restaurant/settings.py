@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-n=bp+brslzpq#mhz9r(#bpo2krjwlh-ll7t0g@t+7qgpcdx!4k
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
-ALLOWED_HOSTS = ["https://restaurant-8pof.onrender.com"]
+ALLOWED_HOSTS = ["restaurant-8pof.onrender.com"]
 
 
 # Application definition
@@ -59,6 +59,7 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
+    "whitenoise.middleware.WhiteNoiseMiddleware",  # add this
     # 'allauth.account.middleware.AccountMiddleware'
 ]
 
@@ -200,6 +201,7 @@ STATIC_ROOT = os.path.join(BASE_DIR, "staticfiles")
 STATICFILES_DIRS = [
     os.path.join(BASE_DIR, "static"),  
 ]
+STATICFILES_STORAGE = "whitenoise.storage.CompressedManifestStaticFilesStorage"
 
 # settings.py
 

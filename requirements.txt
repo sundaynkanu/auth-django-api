@@ -40,3 +40,4 @@ uritemplate
 urllib3
 Werkzeug
 wikipedia
+whitenoise
