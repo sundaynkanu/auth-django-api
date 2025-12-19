@@ -24,9 +24,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-n=bp+brslzpq#mhz9r(#bpo2krjwlh-ll7t0g@t+7qgpcdx!4k'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["https://restaurant-8pof.onrender.com/"]
 
 
 # Application definition
@@ -102,10 +102,10 @@ WSGI_APPLICATION = 'restaurant.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'restaurant',
-        'USER': 'postgres',
-        'PASSWORD': '12345root',
-        'HOST': 'localhost',
+        'NAME': 'restaurant_571n',
+        'USER': 'restaurant_571n_user',
+        'PASSWORD': 'PgH1Uq4pKSdcJbC8RKilSyU4bTQQKhk8',
+        'HOST': 'dpg-d52igmt6ubrc739v8fhg-a',
         'PORT': '5432',
       
     }
